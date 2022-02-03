@@ -13,4 +13,4 @@ The purpose of this page is to familiarize myself with the elements of the GitHu
 | 3 | Table | You can add table of desired rows and columns in the Wiki page
 | 4 | URL | You can insert the URL\Email ID in the Wiki page and can trigger mail to the recipient when the Email ID is clicked
 
-[gayuvenk@gmail.com] (mailto:gayuvenk@gmail.com)
+www.gmail.com (mailto:gayuvenk@gmail.com)
